@@ -1,0 +1,10 @@
+{
+  "name": "ledgerwise-expense-budget-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {"dev":"vite","server":"node server.mjs","build":"vite build","start":"node server.mjs","test":"node --test tests.mjs"},
+  "dependencies":{"express":"5.3.0","react":"19.3.1","react-dom":"19.3.1"},
+  "devDependencies":{"vite":"6.4.6"}
+}

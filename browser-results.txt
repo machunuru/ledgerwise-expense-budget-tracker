@@ -1,0 +1,3 @@
+Browser workflow attempt: exit 1
+[pid=90][err] /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+Interactive UI test not completed.

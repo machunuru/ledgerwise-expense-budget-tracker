@@ -1,0 +1,29 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ledgerwise-expense-budget-tracker@1.0.0 test
+> node --test tests.mjs
+
+✔ money uses exact integer paise, including fractional rupees (2.023296ms)
+✔ calendar dates and year rollover (0.960937ms)
+✔ reject malformed expense fields (0.458512ms)
+✔ create, read, edit and delete persist valid fields (2.579201ms)
+✔ invalid edit does not modify existing record (1.338558ms)
+✔ month boundaries and category / search filters combine (1.257916ms)
+✔ search escapes SQL wildcards and injection-like text (1.106571ms)
+✔ weekly and previous month analytics use exact paise (1.910774ms)
+✔ budget upsert is monthly and amount zero removes limit (1.303743ms)
+✔ category overspend and unbudgeted spending are distinct (1.039545ms)
+✔ empty month produces zeros, every category, and no undefined totals (0.529115ms)
+✔ fictional fixture aggregates reconcile (1.785208ms)
+✔ disk persistence and once-only seeding (2.701652ms)
+✔ CSV quoting, exact currency values and formula mitigation (0.418387ms)
+✔ HTTP REST integration, monthly filter, budget updates, error responses and CSV (116.993644ms)
+✔ production server renders frontend and serves built JS/CSS when dist exists (29.488407ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 457.087722
